@@ -1,0 +1,20 @@
+{
+  "mode": "lite",
+  "worker": "my-notion-comments",
+  "origin": "https://comments.example.com",
+  "publicOrigin": "https://your-site.notion.site",
+  "additionalOrigin": "",
+  "ownerEmail": "you@example.com",
+  "issuer": "https://your-team.cloudflareaccess.com",
+  "audience": "replace-with-access-application-aud",
+  "turnstileSiteKey": "replace-with-site-key",
+  "ownerName": "留言板主",
+  "title": "讀完了，你說呢？",
+  "subtitle": "留下你的想法，和大家聊聊。",
+  "chatTitle": "來聊聊吧！",
+  "accent": "#80601d",
+  "button": "#f3d677",
+  "background": "#fffefa",
+  "mainDatabaseId": "",
+  "backupDatabaseId": ""
+}

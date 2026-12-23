@@ -1,0 +1,24 @@
+{
+  "name": "notion-comments",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "init": "node scripts/setup.mjs init",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "build": "node scripts/setup.mjs build",
+    "provision": "node scripts/setup.mjs provision",
+    "deploy": "node scripts/setup.mjs deploy",
+    "check": "node scripts/setup.mjs check",
+    "preview": "node scripts/preview.mjs",
+    "test:worker": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "wrangler": "4.177.0",
+    "miniflare": "5.20261217.1"
+  }
+}
